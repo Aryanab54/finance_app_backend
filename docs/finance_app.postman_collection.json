@@ -1,0 +1,1047 @@
+{
+  "info": {
+    "_postman_id": "abb67158-f2b8-4e44-9482-08efdf365293",
+    "name": "finance_app",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "42112886"
+  },
+  "item": [
+    {
+      "name": "login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"aryan@example.com\",\"password\":\"secret123\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/users/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "users",
+            "login"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "login",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"email\":\"aryan@example.com\",\"password\":\"secret123\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "login"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "240"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"f0-YR32ebwr4JmocW6zfyM4v/CvsUU\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 14:10:25 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODQ2MjUsImV4cCI6MTc3NjA4OTQyNX0.t9tShTnXOSscYSStYdW60uo1az8KYxAjd-VMtdh3Ekk\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"nil\",\n    \"email\": \"nil@gmail.com\",\n    \"password\": \"nil123\",\n    \"role\": \"viewer\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/users/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "users",
+            "register"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "register",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"nil\",\n    \"email\": \"nil@gmail.com\",\n    \"password\": \"nil123\",\n    \"role\": \"viewer\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "register"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "86"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"56-u8kJvhRiLbzttw6lGQgWlyFGS28\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 14:19:56 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"69d3c10c563dd4f685e04234\",\n    \"name\": \"nil\",\n    \"email\": \"nil@gmail.com\",\n    \"role\": \"viewer\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "get all records",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODAwMTAsImV4cCI6MTc3NjA4NDgxMH0.SZ7Qmj0MjwzL1JEo7VwOFNcmJS00QemWinHgy53475o",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/api/records",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "records"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "get all records",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/records",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "records"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1355"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"54b-Za/239/7srMNxneDqTMSDC7/O7s\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 14:08:16 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"total\": 5,\n    \"page\": 1,\n    \"limit\": 10,\n    \"records\": [\n        {\n            \"_id\": \"69d3aff9563dd4f685e04231\",\n            \"amount\": 45.99,\n            \"type\": \"expense\",\n            \"category\": \"Utilities\",\n            \"date\": \"2025-06-12T00:00:00.000Z\",\n            \"note\": \"Electricity bill\",\n            \"user\": \"69d322edbc9bb8266fb6d901\",\n            \"createdAt\": \"2026-04-06T13:07:05.995Z\",\n            \"updatedAt\": \"2026-04-06T13:07:05.995Z\",\n            \"__v\": 0\n        },\n        {\n            \"_id\": \"69d3afe9563dd4f685e04230\",\n            \"amount\": 800,\n            \"type\": \"income\",\n            \"category\": \"Freelance\",\n            \"date\": \"2025-06-10T00:00:00.000Z\",\n            \"note\": \"Web design project\",\n            \"user\": \"69d322edbc9bb8266fb6d901\",\n            \"createdAt\": \"2026-04-06T13:06:49.592Z\",\n            \"updatedAt\": \"2026-04-06T13:06:49.592Z\",\n            \"__v\": 0\n        },\n        {\n            \"_id\": \"69d3afda563dd4f685e0422f\",\n            \"amount\": 1200,\n            \"type\": \"expense\",\n            \"category\": \"Rent\",\n            \"date\": \"2025-06-05T00:00:00.000Z\",\n            \"user\": \"69d322edbc9bb8266fb6d901\",\n            \"createdAt\": \"2026-04-06T13:06:34.669Z\",\n            \"updatedAt\": \"2026-04-06T13:06:34.669Z\",\n            \"__v\": 0\n        },\n        {\n            \"_id\": \"69d3afca563dd4f685e0422e\",\n            \"amount\": 120.5,\n            \"type\": \"expense\",\n            \"category\": \"Groceries\",\n            \"date\": \"2025-06-03T00:00:00.000Z\",\n            \"note\": \"Weekly grocery run\",\n            \"user\": \"69d322edbc9bb8266fb6d901\",\n            \"createdAt\": \"2026-04-06T13:06:18.502Z\",\n            \"updatedAt\": \"2026-04-06T13:06:18.502Z\",\n            \"__v\": 0\n        },\n        {\n            \"_id\": \"69d3afa5563dd4f685e0422d\",\n            \"amount\": 5000,\n            \"type\": \"income\",\n            \"category\": \"Salary\",\n            \"date\": \"2025-06-01T00:00:00.000Z\",\n            \"note\": \"Monthly salary\",\n            \"user\": \"69d322edbc9bb8266fb6d901\",\n            \"createdAt\": \"2026-04-06T13:05:41.461Z\",\n            \"updatedAt\": \"2026-04-06T13:05:41.461Z\",\n            \"__v\": 0\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "create record",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODAwMTAsImV4cCI6MTc3NjA4NDgxMH0.SZ7Qmj0MjwzL1JEo7VwOFNcmJS00QemWinHgy53475o",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"amount\": 459,\n    \"type\": \"expense\",\n    \"category\": \"Utilities\",\n    \"date\": \"2025-06-12\",\n    \"note\": \"Personal expense\"\n  }\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/records",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "records"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "create record",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"amount\": 459,\n    \"type\": \"expense\",\n    \"category\": \"Utilities\",\n    \"date\": \"2025-06-12\",\n    \"note\": \"Personal expense\"\n  }\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/records",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "records"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "267"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"10b-19MhFA0Z14pM4/3N4C3t2NTMO4o\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:14:10 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"amount\": 459,\n    \"type\": \"expense\",\n    \"category\": \"Utilities\",\n    \"date\": \"2025-06-12T00:00:00.000Z\",\n    \"note\": \"Personal expense\",\n    \"user\": \"69d322edbc9bb8266fb6d901\",\n    \"_id\": \"69d3b1a2563dd4f685e04232\",\n    \"createdAt\": \"2026-04-06T13:14:10.011Z\",\n    \"updatedAt\": \"2026-04-06T13:14:10.011Z\",\n    \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "summary",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODAwMTAsImV4cCI6MTc3NjA4NDgxMH0.SZ7Qmj0MjwzL1JEo7VwOFNcmJS00QemWinHgy53475o",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/dashboard/summary",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "dashboard",
+            "summary"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "summary",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/dashboard/summary",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "dashboard",
+                "summary"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "51"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"33-bE6CHTecQaZyHGwJSwTT5ACZZcA\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:19:23 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"income\": 5800,\n    \"expense\": 1825.49,\n    \"balance\": 3974.51\n}"
+        }
+      ]
+    },
+    {
+      "name": "categories",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODAwMTAsImV4cCI6MTc3NjA4NDgxMH0.SZ7Qmj0MjwzL1JEo7VwOFNcmJS00QemWinHgy53475o",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/dashboard/categories",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "dashboard",
+            "categories"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "categories",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/dashboard/categories",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "dashboard",
+                "categories"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "308"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"134-VwJa4i8xApi9LOIa8VYqkPzrW74\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:21:50 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"_id\": {\n            \"type\": \"income\",\n            \"category\": \"Salary\"\n        },\n        \"total\": 5000\n    },\n    {\n        \"_id\": {\n            \"type\": \"expense\",\n            \"category\": \"Rent\"\n        },\n        \"total\": 1200\n    },\n    {\n        \"_id\": {\n            \"type\": \"income\",\n            \"category\": \"Freelance\"\n        },\n        \"total\": 800\n    },\n    {\n        \"_id\": {\n            \"type\": \"expense\",\n            \"category\": \"Utilities\"\n        },\n        \"total\": 504.99\n    },\n    {\n        \"_id\": {\n            \"type\": \"expense\",\n            \"category\": \"Groceries\"\n        },\n        \"total\": 120.5\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "trends",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODAwMTAsImV4cCI6MTc3NjA4NDgxMH0.SZ7Qmj0MjwzL1JEo7VwOFNcmJS00QemWinHgy53475o",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/dashboard/trends",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "dashboard",
+            "trends"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "trends",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/dashboard/trends",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "dashboard",
+                "trends"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "127"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"7f-U9KyKf+j18xNunCP1sVxl7XI0gs\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:24:16 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"_id\": {\n            \"year\": 2025,\n            \"month\": 6,\n            \"type\": \"income\"\n        },\n        \"total\": 5800\n    },\n    {\n        \"_id\": {\n            \"year\": 2025,\n            \"month\": 6,\n            \"type\": \"expense\"\n        },\n        \"total\": 1825.49\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "recent",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODAwMTAsImV4cCI6MTc3NjA4NDgxMH0.SZ7Qmj0MjwzL1JEo7VwOFNcmJS00QemWinHgy53475o",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/dashboard/recent",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "dashboard",
+            "recent"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "recent",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/dashboard/recent",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "dashboard",
+                "recent"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1581"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"62d-kHw27gu9/SqUpc2HoSD18PKA4E8\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:25:30 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"_id\": \"69d3b1a2563dd4f685e04232\",\n        \"amount\": 459,\n        \"type\": \"expense\",\n        \"category\": \"Utilities\",\n        \"date\": \"2025-06-12T00:00:00.000Z\",\n        \"note\": \"Personal expense\",\n        \"user\": \"69d322edbc9bb8266fb6d901\",\n        \"createdAt\": \"2026-04-06T13:14:10.011Z\",\n        \"updatedAt\": \"2026-04-06T13:14:10.011Z\",\n        \"__v\": 0\n    },\n    {\n        \"_id\": \"69d3aff9563dd4f685e04231\",\n        \"amount\": 45.99,\n        \"type\": \"expense\",\n        \"category\": \"Utilities\",\n        \"date\": \"2025-06-12T00:00:00.000Z\",\n        \"note\": \"Electricity bill\",\n        \"user\": \"69d322edbc9bb8266fb6d901\",\n        \"createdAt\": \"2026-04-06T13:07:05.995Z\",\n        \"updatedAt\": \"2026-04-06T13:07:05.995Z\",\n        \"__v\": 0\n    },\n    {\n        \"_id\": \"69d3afe9563dd4f685e04230\",\n        \"amount\": 800,\n        \"type\": \"income\",\n        \"category\": \"Freelance\",\n        \"date\": \"2025-06-10T00:00:00.000Z\",\n        \"note\": \"Web design project\",\n        \"user\": \"69d322edbc9bb8266fb6d901\",\n        \"createdAt\": \"2026-04-06T13:06:49.592Z\",\n        \"updatedAt\": \"2026-04-06T13:06:49.592Z\",\n        \"__v\": 0\n    },\n    {\n        \"_id\": \"69d3afda563dd4f685e0422f\",\n        \"amount\": 1200,\n        \"type\": \"expense\",\n        \"category\": \"Rent\",\n        \"date\": \"2025-06-05T00:00:00.000Z\",\n        \"user\": \"69d322edbc9bb8266fb6d901\",\n        \"createdAt\": \"2026-04-06T13:06:34.669Z\",\n        \"updatedAt\": \"2026-04-06T13:06:34.669Z\",\n        \"__v\": 0\n    },\n    {\n        \"_id\": \"69d3afca563dd4f685e0422e\",\n        \"amount\": 120.5,\n        \"type\": \"expense\",\n        \"category\": \"Groceries\",\n        \"date\": \"2025-06-03T00:00:00.000Z\",\n        \"note\": \"Weekly grocery run\",\n        \"user\": \"69d322edbc9bb8266fb6d901\",\n        \"createdAt\": \"2026-04-06T13:06:18.502Z\",\n        \"updatedAt\": \"2026-04-06T13:06:18.502Z\",\n        \"__v\": 0\n    },\n    {\n        \"_id\": \"69d3afa5563dd4f685e0422d\",\n        \"amount\": 5000,\n        \"type\": \"income\",\n        \"category\": \"Salary\",\n        \"date\": \"2025-06-01T00:00:00.000Z\",\n        \"note\": \"Monthly salary\",\n        \"user\": \"69d322edbc9bb8266fb6d901\",\n        \"createdAt\": \"2026-04-06T13:05:41.461Z\",\n        \"updatedAt\": \"2026-04-06T13:05:41.461Z\",\n        \"__v\": 0\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "update role or status",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODAwMTAsImV4cCI6MTc3NjA4NDgxMH0.SZ7Qmj0MjwzL1JEo7VwOFNcmJS00QemWinHgy53475o",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"role\": \"analyst\",\n  \"status\": \"inactive\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/users/69d3235ebc9bb8266fb6d902",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "users",
+            "69d3235ebc9bb8266fb6d902"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "update role or status",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"role\": \"analyst\",\n  \"status\": \"inactive\"\n}\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/69d3235ebc9bb8266fb6d902",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "69d3235ebc9bb8266fb6d902"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "200"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"c8-3DsQCaTtlLaK2zzUDddZeW9zwKE\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 13:49:34 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"_id\": \"69d3235ebc9bb8266fb6d902\",\n    \"name\": \"Bryan\",\n    \"email\": \"bryan@example.com\",\n    \"role\": \"analyst\",\n    \"status\": \"inactive\",\n    \"createdAt\": \"2026-04-06T03:07:10.101Z\",\n    \"updatedAt\": \"2026-04-06T13:49:34.521Z\",\n    \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "update record",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODAwMTAsImV4cCI6MTc3NjA4NDgxMH0.SZ7Qmj0MjwzL1JEo7VwOFNcmJS00QemWinHgy53475o",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"amount\": 1500,\n  \"type\": \"expense\",\n  \"category\": \"Food\",\n  \"date\": \"2025-01-15\",\n  \"note\": \"Grocery shopping\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/records/69d3c16a563dd4f685e04235",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "records",
+            "69d3c16a563dd4f685e04235"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "update record",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"amount\": 1500,\n  \"type\": \"expense\",\n  \"category\": \"Food\",\n  \"date\": \"2025-01-15\",\n  \"note\": \"Grocery shopping\"\n}\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/records/69d3c16a563dd4f685e04235",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "records",
+                "69d3c16a563dd4f685e04235"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "263"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"107-k2A+qm4JrP3Sd8OBvevrPF5Ul5s\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 14:25:21 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"_id\": \"69d3c16a563dd4f685e04235\",\n    \"amount\": 1500,\n    \"type\": \"expense\",\n    \"category\": \"Food\",\n    \"date\": \"2025-01-15T00:00:00.000Z\",\n    \"note\": \"Grocery shopping\",\n    \"user\": \"69d322edbc9bb8266fb6d901\",\n    \"createdAt\": \"2026-04-06T14:21:30.238Z\",\n    \"updatedAt\": \"2026-04-06T14:25:21.616Z\",\n    \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "delete record",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDMyMmVkYmM5YmI4MjY2ZmI2ZDkwMSIsInJvbGUiOiJhZG1pbiIsImVtYWlsIjoiYXJ5YW5AZXhhbXBsZS5jb20iLCJpYXQiOjE3NzU0ODAwMTAsImV4cCI6MTc3NjA4NDgxMH0.SZ7Qmj0MjwzL1JEo7VwOFNcmJS00QemWinHgy53475o",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/records/69d3c16a563dd4f685e04235",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "records",
+            "69d3c16a563dd4f685e04235"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "delete record",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/records/69d3c16a563dd4f685e04235",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "records",
+                "69d3c16a563dd4f685e04235"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "16"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"10-RkVqVl5ytYFFiOTWCiG+7GvTVvU\""
+            },
+            {
+              "key": "Date",
+              "value": "Mon, 06 Apr 2026 14:25:57 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "\"Record deleted\""
+        }
+      ]
+    }
+  ]
+}
